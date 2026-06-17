@@ -9,26 +9,26 @@ const techGrid = ['Next.js', 'TypeScript', 'Tailwind', 'React', 'Node', 'GraphQL
 
 const projects = [
   {
-    title: 'Nova Studio Website',
-    description: 'Modern branding site for a creative studio, focusing on performance and storytelling.',
+    title: 'Campus Connect',
+    description: 'A student community landing page for campus events and club updates, designed for clear navigation and fast interaction.',
     image: '/project-1.svg',
-    tech: ['Next.js', 'Tailwind', 'Vercel'],
+    tech: ['Next.js', 'Tailwind CSS', 'Vercel'],
     liveUrl: '#',
     githubUrl: '#'
   },
   {
-    title: 'Coach Connect',
-    description: 'Client-facing coaching platform with booking flows, resource library, and testimonials.',
+    title: 'StudySpace',
+    description: 'A responsive learning hub concept built to showcase resources, schedules, and student collaboration tools.',
     image: '/project-2.svg',
-    tech: ['React', 'TypeScript', 'Node.js'],
+    tech: ['React', 'TypeScript', 'CSS'],
     liveUrl: '#',
     githubUrl: '#'
   },
   {
-    title: 'Product Launch Landing',
-    description: 'High-conversion landing page designed for fast loading and brand clarity.',
+    title: 'LaunchKit',
+    description: 'A polished landing page for event signups and product launches, focused on modern branding and conversion.',
     image: '/project-3.svg',
-    tech: ['Next.js', 'Contentful', 'SEO'],
+    tech: ['Next.js', 'SEO', 'Performance'],
     liveUrl: '#',
     githubUrl: '#'
   }
@@ -77,9 +77,9 @@ export default function HomePage() {
               Designed for clarity, growth, and connection.
             </div>
             <div className="space-y-6">
-              <p className="text-sm uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Your Name / Freelance Web Developer / Life Coach</p>
-              <h1 className="text-5xl font-semibold tracking-tight text-slate-950 dark:text-white sm:text-6xl">Creating thoughtful digital experiences with calm, modern design.</h1>
-              <p className="max-w-xl text-lg leading-8 text-slate-600 dark:text-slate-300">I help purpose-driven brands and coaches build websites that feel premium, perform beautifully, and make it easier to connect with the right audience.</p>
+              <p className="text-sm uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Breeze / Student / Web Developer</p>
+              <h1 className="text-5xl font-semibold tracking-tight text-slate-950 dark:text-white sm:text-6xl">Building polished student web projects with clean design and strong performance.</h1>
+              <p className="max-w-xl text-lg leading-8 text-slate-600 dark:text-slate-300">As a student developer, I create responsive websites that balance modern design, accessibility, and fast-loading experiences for small teams, events, and personal brands.</p>
             </div>
             <div className="flex flex-wrap gap-4">
               <a href="#projects" className="inline-flex items-center justify-center rounded-full bg-slate-950 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
@@ -167,11 +167,11 @@ export default function HomePage() {
           <SectionHeading eyebrow="Contact" title="Let's build something that feels right." />
           <div className="grid gap-10 lg:grid-cols-[1.1fr_.9fr]">
             <div className="space-y-6 rounded-3xl border border-slate-200 bg-white/80 p-8 shadow-soft dark:border-slate-700 dark:bg-slate-950/70">
-              <p className="text-lg text-slate-600 dark:text-slate-300">Reach out for new projects, collaborations, or a friendly conversation about digital strategy.</p>
+              <p className="text-lg text-slate-600 dark:text-slate-300">Reach out for new projects, collaborations, or a friendly conversation about web development and student-led digital work.</p>
               <div className="grid gap-4 text-sm text-slate-600 dark:text-slate-300">
-                <p className="flex items-center gap-3"><Mail className="h-4 w-4" /> hello@example.com</p>
-                <p className="flex items-center gap-3"><Linkedin className="h-4 w-4" /> linkedin.com/in/yourname</p>
-                <p className="flex items-center gap-3"><Github className="h-4 w-4" /> github.com/yourname</p>
+                <p className="flex items-center gap-3"><Mail className="h-4 w-4" /> zsir93100@gmail.com</p>
+                <p className="flex items-center gap-3"><Linkedin className="h-4 w-4" /> linkedin.com/in/breeze</p>
+                <p className="flex items-center gap-3"><Github className="h-4 w-4" /> github.com/zsir93100-byte</p>
               </div>
             </div>
             <form className="space-y-5 rounded-3xl border border-slate-200 bg-white/80 p-8 shadow-soft dark:border-slate-700 dark:bg-slate-950/70">
@@ -194,7 +194,7 @@ export default function HomePage() {
 
         <footer className="border-t border-slate-200 py-8 text-sm text-slate-500 dark:border-slate-700 dark:text-slate-400">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <p>© {new Date().getFullYear()} Your Name. Built for clarity and connection.</p>
+            <p>© {new Date().getFullYear()} Breeze. Built for clarity and connection.</p>
             <div className="flex items-center gap-4">
               <a href="#" className="transition hover:text-sky-600">Dribbble</a>
               <a href="#" className="transition hover:text-sky-600">Twitter</a>

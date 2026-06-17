@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Your Name | Portfolio',
-  description: 'Professional portfolio for Your Name, Freelance Web Developer and Life Coach. Modern single-page site with projects, skills, and contact.',
+  title: 'Breeze | Student Web Developer',
+  description: 'Student portfolio for Breeze, aspiring web developer and modern front-end designer. Showcasing responsive projects, skills, and contact information.',
   metadataBase: new URL('https://example.com'),
   openGraph: {
-    title: 'Your Name | Portfolio',
-    description: 'Professional portfolio for Your Name, Freelance Web Developer and Life Coach.',
+    title: 'Breeze | Student Web Developer',
+    description: 'Student portfolio for Breeze, aspiring web developer and modern front-end designer.',
     type: 'website'
   }
 };
