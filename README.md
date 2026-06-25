@@ -45,7 +45,19 @@ npm run build
 
 Push this repository to GitHub and connect it in Vercel. The default settings work with Next.js App Router.
 
-5. Vercel deployment steps
+5. Contact form setup
+
+To enable real message delivery from the contact form, configure email settings using environment variables.
+
+- `CONTACT_DESTINATION_EMAIL` — the email address that should receive contact submissions.
+- `SMTP_HOST` — your SMTP provider hostname.
+- `SMTP_PORT` — your SMTP port (often `587` or `465`).
+- `SMTP_USER` — your SMTP login username.
+- `SMTP_PASS` — your SMTP login password.
+
+When deploying to Vercel, add these variables in the Project Settings > Environment Variables.
+
+6. Vercel deployment steps
 
 - Sign in to https://vercel.com with your GitHub account.
 - Create a new project and import this repository.

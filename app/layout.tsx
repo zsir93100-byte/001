@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Breeze | Student Web Developer',
-  description: 'Student portfolio for Breeze, aspiring web developer and modern front-end designer. Showcasing responsive projects, skills, and contact information.',
-  metadataBase: new URL('https://example.com'),
+  title: 'Breeze | Web Developer for Local Businesses — Fast, Modern Websites',
+  description: 'I build fast, responsive websites for cafes, coaches, and small businesses. Next.js 15, TypeScript, and Tailwind CSS. Based in Luoyang, China.',
+  metadataBase: new URL('https://main.breeze-portfolio.pages.dev'),
   openGraph: {
-    title: 'Breeze | Student Web Developer',
-    description: 'Student portfolio for Breeze, aspiring web developer and modern front-end designer.',
-    type: 'website'
+    title: 'Breeze | Web Developer for Local Businesses',
+    description: 'Fast, modern websites for cafes, coaches, and small businesses. Built with Next.js 15 and TypeScript.',
+    type: 'website',
+    images: [{ url: '/og-image.svg', width: 1200, height: 630 }]
   }
 };
 

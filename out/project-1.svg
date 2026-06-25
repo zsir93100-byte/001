@@ -1,0 +1,28 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cafeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="50%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="24" fill="url(#cafeBg)"/>
+  <g transform="translate(600,340)">
+    <rect x="-70" y="-20" width="140" height="100" rx="16" fill="white" opacity="0.95"/>
+    <path d="M70 10 Q110 10 110 40 Q110 80 70 80" fill="white" opacity="0.95"/>
+    <rect x="-50" y="20" width="100" height="12" rx="6" fill="#78350f" opacity="0.3"/>
+  </g>
+  <g stroke="white" stroke-width="3" opacity="0.4" stroke-linecap="round">
+    <path d="M560 230 Q555 210 560 190"/>
+    <path d="M600 220 Q595 200 600 175"/>
+    <path d="M640 230 Q635 210 640 190"/>
+  </g>
+  <rect x="330" y="490" width="540" height="32" rx="8" fill="white" opacity="0.15"/>
+  <rect x="400" y="540" width="400" height="16" rx="6" fill="white" opacity="0.08"/>
+  <rect x="480" y="580" width="240" height="40" rx="20" fill="url(#warm)"/>
+  <text x="600" y="606" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#451a03">View Live Site →</text>
+</svg>

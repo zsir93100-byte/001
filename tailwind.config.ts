@@ -5,6 +5,7 @@ export default {
     './app/**/*.{js,ts,jsx,tsx}',
     './components/**/*.{js,ts,jsx,tsx}'
   ],
+  darkMode: ['selector', '[data-theme="dark"]'],
   theme: {
     extend: {
       boxShadow: {
